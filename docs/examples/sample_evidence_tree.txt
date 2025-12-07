@@ -1,0 +1,15 @@
+evidence-20251208-180301/
+  ├── etc/
+  ├── home/
+  ├── root/
+  ├── var/
+  │   └── log/
+  ├── search_results/
+  │   ├── base64.txt
+  │   ├── xmrig.txt
+  │   └── curl_.txt
+  ├── recent_files.txt
+  ├── bash_history_paths.txt
+  ├── bash_history_files/
+  │   └── _mnt_compromised_home_ec2-user_.bash_history
+  └── clamav_scan.txt
